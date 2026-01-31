@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Compras</title>
+</head>
+<body>
+
+    <h1>Lista de compras</h1>
+
+    <input type="text" id="producto" placeholder="Producto">
+    <input type="text" id="categoria" placeholder="Categoría">
+    <button onclick="agregarProducto()">Agregar</button>
+
+    <br><br>
+
+    <input type="text" id="filtro" placeholder="Filtrar categoría">
+    <button onclick="filtrarProductos()">Filtrar</button>
+    <button onclick="mostrarProductos()">Mostrar todo</button>
+
+    <ul id="lista"></ul>
+
+    <script src="compras.js"></script>
+</body>
+</html>
